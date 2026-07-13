@@ -1,0 +1,50 @@
+/**
+ * Design tokens for Bloom UI.
+ * Consumers import this once (import 'bloom-ui/styles.css') and can override
+ * any variable to re-theme the whole library.
+ */
+:root {
+  /* Brand palette */
+  --bloom-color-primary: #6d28d9;
+  --bloom-color-primary-hover: #5b21b6;
+  --bloom-color-primary-contrast: #ffffff;
+
+  /* Semantic colors */
+  --bloom-color-bg: #ffffff;
+  --bloom-color-surface: #ffffff;
+  --bloom-color-text: #1f2430;
+  --bloom-color-text-muted: #6b7280;
+  --bloom-color-border: #e2e5eb;
+
+  --bloom-color-success: #16a34a;
+  --bloom-color-warning: #d97706;
+  --bloom-color-danger: #dc2626;
+  --bloom-color-info: #2563eb;
+
+  /* Radii */
+  --bloom-radius-sm: 6px;
+  --bloom-radius-md: 10px;
+  --bloom-radius-lg: 16px;
+  --bloom-radius-full: 999px;
+
+  /* Spacing scale */
+  --bloom-space-1: 4px;
+  --bloom-space-2: 8px;
+  --bloom-space-3: 12px;
+  --bloom-space-4: 16px;
+  --bloom-space-5: 24px;
+
+  /* Typography */
+  --bloom-font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --bloom-font-size-sm: 0.85rem;
+  --bloom-font-size-md: 0.95rem;
+  --bloom-font-size-lg: 1.05rem;
+
+  /* Elevation */
+  --bloom-shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.08);
+  --bloom-shadow-md: 0 6px 20px rgba(16, 24, 40, 0.12);
+  --bloom-shadow-lg: 0 20px 48px rgba(16, 24, 40, 0.22);
+
+  /* Focus ring */
+  --bloom-ring: 0 0 0 3px rgba(109, 40, 217, 0.35);
+}

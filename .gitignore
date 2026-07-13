@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+storybook-static/
+
+# Logs / editor / OS cruft
+*.log
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db

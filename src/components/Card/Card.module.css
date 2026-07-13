@@ -1,0 +1,38 @@
+.card {
+  background: var(--bloom-color-surface);
+  border-radius: var(--bloom-radius-lg);
+  overflow: hidden;
+  font-family: var(--bloom-font-family);
+  color: var(--bloom-color-text);
+}
+
+.elevated {
+  box-shadow: var(--bloom-shadow-md);
+  border: 1px solid transparent;
+}
+
+.outlined {
+  border: 1px solid var(--bloom-color-border);
+}
+
+.header {
+  padding: var(--bloom-space-4);
+  border-bottom: 1px solid var(--bloom-color-border);
+  font-weight: 600;
+}
+
+.footer {
+  padding: var(--bloom-space-4);
+  border-top: 1px solid var(--bloom-color-border);
+  background: rgba(16, 24, 40, 0.02);
+}
+
+.body.sm {
+  padding: var(--bloom-space-3);
+}
+.body.md {
+  padding: var(--bloom-space-4);
+}
+.body.lg {
+  padding: var(--bloom-space-5);
+}

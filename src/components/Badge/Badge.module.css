@@ -1,0 +1,45 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--bloom-font-family);
+  font-weight: 600;
+  line-height: 1;
+  border-radius: var(--bloom-radius-full);
+  border: 1px solid transparent;
+  white-space: nowrap;
+}
+
+.sm {
+  font-size: 0.7rem;
+  padding: 3px 8px;
+}
+.md {
+  font-size: 0.78rem;
+  padding: 4px 10px;
+}
+
+/* Soft-tinted variants (colored text + translucent background) */
+.neutral {
+  color: #374151;
+  background: rgba(55, 65, 81, 0.1);
+}
+.primary {
+  color: var(--bloom-color-primary);
+  background: rgba(109, 40, 217, 0.12);
+}
+.success {
+  color: var(--bloom-color-success);
+  background: rgba(22, 163, 74, 0.12);
+}
+.warning {
+  color: var(--bloom-color-warning);
+  background: rgba(217, 119, 6, 0.14);
+}
+.danger {
+  color: var(--bloom-color-danger);
+  background: rgba(220, 38, 38, 0.12);
+}
+.info {
+  color: var(--bloom-color-info);
+  background: rgba(37, 99, 235, 0.12);
+}
